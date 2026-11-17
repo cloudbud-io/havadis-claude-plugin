@@ -1,0 +1,17 @@
+{
+  "name": "havadis",
+  "owner": {
+    "name": "cloudbud",
+    "url": "https://cloudbud.co"
+  },
+  "metadata": {
+    "description": "Havadis plugins for Claude: brand-aware content, topics, publishing and search reports."
+  },
+  "plugins": [
+    {
+      "name": "havadis",
+      "source": "./plugins/havadis",
+      "description": "Create brand-aware blog and social content, find topics, schedule posts and read search and AI visibility reports from your Havadis workspace."
+    }
+  ]
+}

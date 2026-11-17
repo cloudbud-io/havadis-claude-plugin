@@ -1,0 +1,46 @@
+# Havadis plugins for Claude
+
+The official Claude plugin marketplace for [Havadis](https://gethavadis.co),
+brand-aware AI content for blogs and social media. It holds one plugin,
+[`havadis`](plugins/havadis), which connects Claude to your Havadis
+workspace and adds skills for writing content, finding topics, scheduling
+posts and reading search and AI visibility reports.
+
+## Install
+
+**Claude (claude.ai, Desktop, mobile):** find Havadis in the connector
+directory, or add a custom connector with the address
+`https://api.gethavadis.co/api/mcp` and sign in with your Havadis account.
+
+**Claude Code:**
+
+```
+/plugin install havadis --marketplace cloudbud-io/havadis-claude-plugin
+```
+
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add cloudbud-io/havadis-claude-plugin
+/plugin install havadis@havadis
+```
+
+## Troubleshooting
+
+- **Sign-in loops or fails:** sign in to https://gethavadis.co in the same
+  browser first, then connect again.
+- **"analysis_required":** the brand's website has not been analysed yet.
+  Ask Claude to set up the brand; the first analysis is free.
+- **"daily_spend_cap_exceeded":** the connection reached its daily credit
+  limit; it resets at 00:00 UTC.
+- **A tool is missing after an update:** disconnect and connect again so
+  the new permissions are granted.
+
+## Contributing
+
+Pull requests that improve the skills are welcome. Run
+`claude plugin validate plugins/havadis` before opening one.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

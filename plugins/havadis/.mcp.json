@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "havadis": {
+      "type": "http",
+      "url": "https://api.gethavadis.co/api/mcp"
+    }
+  }
+}
