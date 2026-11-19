@@ -9,7 +9,8 @@ posts and reading search and AI visibility reports.
 ## Install
 
 **Claude (claude.ai, Desktop, mobile):** find Havadis in the connector
-directory, or add a custom connector with the address
+directory, or add a custom connector (Plugins > Add > Add custom connector)
+with the address
 `https://api.gethavadis.co/api/mcp` and sign in with your Havadis account.
 
 **Claude Code:**
