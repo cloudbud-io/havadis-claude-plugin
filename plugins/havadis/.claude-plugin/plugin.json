@@ -10,9 +10,16 @@
   "homepage": "https://gethavadis.co",
   "repository": "https://github.com/cloudbud-io/havadis-claude-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "content", "seo", "blog", "social-media", "publishing"],
+  "keywords": [
+    "marketing",
+    "content",
+    "seo",
+    "blog",
+    "social-media",
+    "publishing"
+  ],
   "icon": "assets/icon.png",
-  "documentationUrl": "https://gethavadis.co/developers",
+  "documentationUrl": "https://gethavadis.co/developers/claude",
   "supportUrl": "https://gethavadis.co/contact",
   "privacyPolicyUrl": "https://gethavadis.co/privacy",
   "termsOfServiceUrl": "https://gethavadis.co/terms"

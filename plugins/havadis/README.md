@@ -41,6 +41,6 @@ to your Havadis workspace and teaches it the workflows.
 - You can disconnect Claude from Settings > Developer > Connected apps in
   Havadis, or from Claude's connector settings.
 
-Documentation: https://gethavadis.co/developers
+Documentation: https://gethavadis.co/developers/claude
 Support: https://gethavadis.co/contact
 Privacy: https://gethavadis.co/privacy

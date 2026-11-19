@@ -27,6 +27,10 @@ On Claude Code older than 2.1.275, add the marketplace first:
 
 ## Troubleshooting
 
+The full guide, in English and Turkish, is at
+https://gethavadis.co/developers/claude.
+
+
 - **Sign-in loops or fails:** sign in to https://gethavadis.co in the same
   browser first, then connect again.
 - **"analysis_required":** the brand's website has not been analysed yet.
