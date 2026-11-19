@@ -16,8 +16,7 @@ to your Havadis workspace and teaches it the workflows.
 
 - **Claude (claude.ai, Desktop, mobile):** find Havadis in the connector
   directory, or add a custom connector (Plugins > Add > Add custom connector)
-with the address
-  `https://api.gethavadis.co/api/mcp`.
+  with the address `https://api.gethavadis.co/api/mcp`.
 - **Claude Code:**
 
   ```
