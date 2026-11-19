@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 (2026-11-19)
+
+- create-content reads each generated item's id from the job's `platforms`.
+- Documentation points to https://gethavadis.co/developers/claude.
+
 ## 1.0.0 (2026-11-17)
 
 - First release: the Havadis connector, five skills (create-content,

@@ -29,8 +29,9 @@ Work through the Havadis connector's tools.
 5. Poll `get_job` every few seconds until `status` is `completed`,
    `completed_with_warnings` (also a success) or `failed`. Give the user a
    short progress line now and then, not every poll.
-6. Read the result: `resultContentId` from `get_job`, or every item from
-   `list_content` whose `jobId` matches. Open each with `get_content`.
+6. Read the result: each entry of `platforms` in `get_job` carries the
+   `contentId` of one content type once it is written. Open each with
+   `get_content`.
 
 ## Present and refine
 
