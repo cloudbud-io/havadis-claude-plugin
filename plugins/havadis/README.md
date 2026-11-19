@@ -43,5 +43,5 @@ with the address
   Havadis, or from Claude's connector settings.
 
 Documentation: https://gethavadis.co/developers/claude
-Support: https://gethavadis.co/contact
+Support: hello@cloudbud.co
 Privacy: https://gethavadis.co/privacy

@@ -4,6 +4,7 @@
 
 - create-content reads each generated item's id from the job's `platforms`.
 - Documentation points to https://gethavadis.co/developers/claude.
+- Support goes to hello@cloudbud.co.
 
 ## 1.0.0 (2026-11-17)
 
