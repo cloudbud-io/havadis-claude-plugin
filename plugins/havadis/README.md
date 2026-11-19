@@ -29,7 +29,8 @@ to your Havadis workspace and teaches it the workflows.
   in with your Havadis account; no API key is needed.
 - Skills: create-content, find-topics, set-up-brand, publish-content,
   review-performance.
-- Commands: `/havadis:write`, `/havadis:topics`, `/havadis:report`.
+- Commands: `/havadis:write`, `/havadis:topics`, `/havadis:schedule`,
+  `/havadis:report`, `/havadis:brand`.
 
 ## Good to know
 

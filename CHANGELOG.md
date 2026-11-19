@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `/havadis:brand` sets up or analyses a brand, and `/havadis:schedule`
+  schedules or cancels a post.
+
 ## 1.1.0 (2026-11-19)
 
 - create-content reads each generated item's id from the job's `platforms`.
