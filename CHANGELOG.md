@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-11-19)
 
 - `/havadis:start` shows the brands and credits a connection reaches and
   example requests written for the user's own brand.
