@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `/havadis:start` shows the brands and credits a connection reaches and
+  example requests written for the user's own brand.
 - `/havadis:brand` sets up or analyses a brand, and `/havadis:schedule`
   schedules or cancels a post.
 
