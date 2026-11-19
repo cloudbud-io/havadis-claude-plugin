@@ -1,5 +1,6 @@
 ---
 description: Write a brand-aware blog or social post with Havadis
+argument-hint: "[brand, content type and topic]"
 ---
 
 Follow the create-content skill to write the content the user describes
