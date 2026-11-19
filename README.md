@@ -26,6 +26,12 @@ On Claude Code older than 2.1.275, add the marketplace first:
 /plugin install havadis@havadis
 ```
 
+## Get started
+
+Type `/havadis:start` to see your brands, credits and example requests for
+your own brand. More examples are in the
+[plugin README](plugins/havadis/README.md#example-prompts).
+
 ## Troubleshooting
 
 The full guide, in English and Turkish, is at

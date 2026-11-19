@@ -5,12 +5,36 @@ learns the brand from its website first: what it sells, who it sells to,
 how it speaks and which claims it must not make. This plugin connects Claude
 to your Havadis workspace and teaches it the workflows.
 
-## What you can ask
+## Example prompts
+
+Type `/havadis:start` to see your brands and credits, with examples written
+for your own brand. Or try one of these, in any language.
+
+**Set up a brand**
+
+- "Add my brand to Havadis. Our website is https://example.com."
+
+**Write**
 
 - "Write a blog post for my brand about choosing a winter moisturizer."
+- "Write a LinkedIn post and an X thread about our new spring collection."
+- "Make the introduction of that post shorter and end it with a call to
+  action."
+
+**Find topics**
+
 - "What should we write about next? Use our Search Console data."
+- "Suggest blog topics for the product page https://example.com/product."
+
+**Publish**
+
 - "Schedule the LinkedIn version for Thursday 09:00 Istanbul time."
+- "Publish the latest blog post to our website tomorrow at 10:00."
+
+**Reports**
+
 - "How is our content doing on Google, and do AI assistants mention us?"
+- "Which of our posts are losing clicks on Google?"
 
 ## Install
 
