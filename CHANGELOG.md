@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 (2026-12-14)
+
+- The README and the listing description say that Havadis, not Claude,
+  writes the content, with a Google Gemini model by default, and who runs
+  it.
+
 ## 1.2.0 (2026-11-19)
 
 - `/havadis:start` shows the brands and credits a connection reaches and
