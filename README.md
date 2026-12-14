@@ -6,6 +6,13 @@ brand-aware AI content for blogs and social media. It holds one plugin,
 workspace and adds skills for writing content, finding topics, scheduling
 posts and reading search and AI visibility reports.
 
+Claude does not write the posts: it passes your request to Havadis, and
+another AI model writes the answer. Havadis, a product of cloudbud
+(https://cloudbud.co), runs that model on its own service: a Google Gemini
+model by default, or a model from OpenAI, Anthropic, xAI, Mistral or another
+provider that you pick on a paid plan. See
+[Who writes the content](plugins/havadis/README.md#who-writes-the-content).
+
 ## Install
 
 **Claude (claude.ai, Desktop, mobile):** find Havadis in the connector

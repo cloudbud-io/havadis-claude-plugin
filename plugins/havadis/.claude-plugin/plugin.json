@@ -2,7 +2,7 @@
   "name": "havadis",
   "displayName": "Havadis",
   "version": "1.2.0",
-  "description": "Create brand-aware blog and social content, find topics, schedule posts and read search and AI visibility reports from your Havadis workspace.",
+  "description": "Create brand-aware blog and social content, find topics, schedule posts and read search and AI visibility reports from your Havadis workspace. Havadis writes the content with its own AI models (Google Gemini by default), not with Claude.",
   "author": {
     "name": "cloudbud",
     "url": "https://cloudbud.co"

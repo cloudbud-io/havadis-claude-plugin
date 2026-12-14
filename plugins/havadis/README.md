@@ -5,6 +5,19 @@ learns the brand from its website first: what it sells, who it sells to,
 how it speaks and which claims it must not make. This plugin connects Claude
 to your Havadis workspace and teaches it the workflows.
 
+## Who writes the content
+
+Claude does not write the posts. When you ask for a blog post, a social
+post, a brand analysis or topic suggestions, Claude passes your request to
+Havadis, and another AI model writes the answer. Havadis, a product of
+cloudbud (https://cloudbud.co), runs that model on its own service. By
+default it is a Google Gemini model. On paid plans you can pick a model from
+OpenAI, Anthropic, xAI, Mistral or another provider instead; ask Claude
+"Which AI models can I use in Havadis?" to see the list for your plan.
+
+Claude writes only the edits you ask for in the conversation, such as "make
+the introduction shorter", and saves them to Havadis.
+
 ## Example prompts
 
 Type `/havadis:start` to see your brands and credits, with examples written
