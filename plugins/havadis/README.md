@@ -1,7 +1,8 @@
 # Havadis for Claude
 
-Havadis writes blog posts and social content in your brand's own voice. It
-learns the brand from its website first: what it sells, who it sells to,
+Havadis measures where your brand appears on Google and in AI answers, then
+writes the blog posts and social content that close the gaps in your brand's
+own voice. It learns the brand from its website first: what it sells, who it sells to,
 how it speaks and which claims it must not make. This plugin connects Claude
 to your Havadis workspace and teaches it the workflows.
 

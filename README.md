@@ -1,7 +1,9 @@
 # Havadis plugins for Claude
 
 The official Claude plugin marketplace for [Havadis](https://gethavadis.co),
-brand-aware AI content for blogs and social media. It holds one plugin,
+the AI search visibility platform that measures where a brand appears on
+Google and in AI answers and writes the content that closes the gaps. It
+holds one plugin,
 [`havadis`](plugins/havadis), which connects Claude to your Havadis
 workspace and adds skills for writing content, finding topics, scheduling
 posts and reading search and AI visibility reports.
