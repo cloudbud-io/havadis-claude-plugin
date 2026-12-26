@@ -13,9 +13,9 @@ Posting goes out on the user's own accounts, so every step is confirmed.
    WordPress, IdeaSoft, LinkedIn and Threads accounts with a
    `connectionId`. With none, the user connects one in the Havadis
    dashboard first.
-3. Instagram, Pinterest and TikTok posts are visuals: they are published
-   from the Havadis dashboard, where the user sees the image or video
-   first. Send them there with the item's `dashboardUrl`.
+3. Instagram and Pinterest posts are visuals: they are published from the
+   Havadis dashboard, where the user sees the image first. Send them there
+   with the item's `dashboardUrl`.
 4. Agree on the account, the time and the user's time zone (IANA, for
    example `Europe/Istanbul`). Show the final text. To publish right away,
    schedule a few minutes ahead.

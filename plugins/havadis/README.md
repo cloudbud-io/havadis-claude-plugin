@@ -76,7 +76,7 @@ for your own brand. Or try one of these, in any language.
   you the cost and asks before every paid call. Each connection can spend at
   most 350 credits a day.
 - Covers and other visuals are made in the Havadis dashboard, not through
-  Claude. Instagram, Pinterest and TikTok posts are published from there too.
+  Claude. Instagram and Pinterest posts are published from there too.
 - You can disconnect Claude from Settings > Developer > Connected apps in
   Havadis, or from Claude's connector settings.
 
