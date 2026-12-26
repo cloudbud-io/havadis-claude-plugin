@@ -1,6 +1,6 @@
 ---
 name: create-content
-description: Use when the user wants a blog post, LinkedIn post, X thread, Instagram or Pinterest post, viral content idea or ad copy written for their brand with Havadis, or wants to edit a piece Havadis already wrote.
+description: Use when the user wants a blog post, LinkedIn post, X thread, Instagram post or Pinterest post written for their brand with Havadis, or wants to edit a piece Havadis already wrote.
 ---
 
 # Create content with Havadis
@@ -15,9 +15,9 @@ Work through the Havadis connector's tools.
    Call `get_brand`; if `knowledgeStatus` is not `completed`, follow the
    set-up-brand skill first, since generation refuses an unanalysed brand.
 2. Agree on the job with the user: content types (`blog`, `linkedin`,
-   `x_thread`, `instagram`, `pinterest`, `viral_content`, `ad_creative`),
-   a brief of at least a sentence or two, keywords if they have any, and the
-   language (omit it to write in the brand's default language).
+   `x_thread`, `instagram`, `pinterest`), a brief of at least a sentence or
+   two, keywords if they have any, and the language (omit it to write in the
+   brand's default language).
 3. Call `estimate_job_cost` with the content types and `get_credit_balance`.
    Tell the user the credits it will cost with the default model and what
    they have, then ask them to confirm. Never call `create_job` without a
