@@ -53,6 +53,8 @@ https://gethavadis.co/developers/claude.
   Ask Claude to set up the brand; the first analysis is free.
 - **"daily_spend_cap_exceeded":** the connection reached its daily credit
   limit; it resets at 00:00 UTC.
+- **"plan_required":** the account has no active plan. Start the trial or
+  choose a plan in the Havadis dashboard; existing content can still be read.
 - **A tool is missing after an update:** disconnect and connect again so
   the new permissions are granted.
 

@@ -49,4 +49,7 @@ Work through the Havadis connector's tools.
 - `feature_locked` names the plan that unlocks a feature; tell the user
   instead of retrying. `insufficient_credits` and `daily_spend_cap_exceeded`
   carry the numbers to show them; do not retry before `retryAfterSeconds`.
+- `plan_required` means the account has no active plan: say so, tell the user
+  to start the trial or choose a plan in the Havadis dashboard and stop;
+  existing content can still be read.
 - Reply in the user's language.
