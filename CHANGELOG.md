@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2 (2026-12-28)
+
+- The skills and the README explain `plan_required`: the account has no
+  active plan, so Claude points to the Havadis dashboard instead of retrying.
+- In the trial only the first website is analysed for free.
+- The skills no longer name content types and channels Havadis has dropped.
+
 ## 1.2.1 (2026-12-14)
 
 - The README and the listing description say that Havadis, not Claude,
